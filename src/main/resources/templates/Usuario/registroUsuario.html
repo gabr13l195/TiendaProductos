@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de usuarios</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.1/dist/flowbite.min.css" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/estilos.css}">
+</head>
+<body>
+    <h2> Registro de Usuarios</h2>
+    <form th:action="@{/registro}" method="post">
+        <div>
+            <label for="nombre" class="form-label">Nombre</label>
+            <input type="text" id="nombre" name="nombre" class="form-control" required th:value="${nombre}">
+        </div>
+        <div>
+            <label for="email" class="form-label">Email</label>
+            <input type="email" id="email" name="email" class="form-control"required th:value="${email}">
+        </div>
+        <div>
+            <label for="password" class="form-label">Password</label>
+            <input type="password" id="password" name="password" class="form-control" required th:value="${password}">
+        </div>
+        <button type="submit">Registrar</button>
+    </form>
+
+
+
+<script src="https://zcdn.jsdelivr.net/npm/flowbite@3.1.1/dist/flowbite.min.js"></script>
+</body>
+</html>
